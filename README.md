@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Praveen Kumar 👋
 
-<!--
-**PraveenKumarVattikulla/PraveenKumarVattikulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Python Developer | Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+🎓 M.Tech CSE Graduate  
+💻 Strong in Python, Django, FastAPI  
+🧠 Experience in Deep Learning (LSTM, GRU, MLP, XGBoost)  
+📊 Worked with 300K+ dataset records  
+🔐 Interested in Python & AI  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Technical Skills
+- Python
+- Django & FastAPI
+- SQL
+- TensorFlow
+- Scikit-learn
+- Pandas & NumPy
+- AWS (Basic)
+- Git & GitHub
+
+---
+
+## 📌 Featured Project
+🔍 Ransomware Detection using Deep Learning  
+👉 Check my repository: ransomware-detection-ml
+
+---
+
+## 📫 Contact
+📧 pvattikulla@mail.com
