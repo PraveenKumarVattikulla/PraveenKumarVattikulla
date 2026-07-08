@@ -1,6 +1,6 @@
 # Hi, I'm Praveen Kumar 👋
 
-## 🚀 Python Developer | Machine Learning Enthusiast
+## 🚀 Java Developer | Python | SQL | Machine Learning Enthusiast
 
 🎓 M.Tech CSE Graduate  
 💻 Strong in Python, Django, FastAPI  
@@ -11,6 +11,7 @@
 ---
 
 ## 🛠 Technical Skills
+- Java
 - Python
 - Django & FastAPI
 - SQL
